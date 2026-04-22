@@ -1,0 +1,20 @@
+{
+  "name": "calendar-board-app",
+  "version": "1.0.0",
+  "description": "Calendar schedule board built with Node, Express, MariaDB, EJS and FullCalendar",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "mariadb": "^3.4.0",
+    "method-override": "^3.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
