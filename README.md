@@ -62,3 +62,7 @@ calendar-board-app
 - 프런트 캘린더는 FullCalendar CDN 사용
 - 화면은 EJS + Bootstrap 사용
 - DB 연결은 MariaDB Pool 사용
+
+## 화면
+<img width="1886" height="922" alt="image" src="https://github.com/user-attachments/assets/6793d112-31fc-4d39-9aa5-16beeec6a2ab" />
+
